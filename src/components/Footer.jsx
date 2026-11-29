@@ -23,7 +23,7 @@ export default function Footer({ onNavigateToSection, onOpenListModal, onSelectC
                   <path d="M3 13V11C3 7.68629 5.68629 5 9 5H15C18.3137 5 21 7.68629 21 11V13M3 13H21M3 13V19M21 13V19M8 13V19M16 13V19" />
                 </svg>
               </div>
-              <span className="text-2xl font-black tracking-tight text-white">Rent<span className="text-[#8AE0B3]">Bridge</span></span>
+              <span className="text-2xl font-black tracking-tight text-white">Oga<span className="text-[#8AE0B3]">Homes</span></span>
             </div>
 
             <p className="text-xs text-[#E2D7C8] leading-relaxed max-w-sm">
@@ -118,7 +118,7 @@ export default function Footer({ onNavigateToSection, onOpenListModal, onSelectC
               <button 
                 onClick={() => onNavigateToSection('about')} 
                 className="text-left hover:text-white transition-colors text-[#8AE0B3] font-semibold cursor-pointer">
-                • About RentBridge & Mission
+                • About OgaHomes & Mission
               </button>
               <Link 
                 href="/requests" 
@@ -148,7 +148,7 @@ export default function Footer({ onNavigateToSection, onOpenListModal, onSelectC
         <div className="mt-12 pt-8 border-t border-[#252926] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8F8372]">
           <div>
             <p>
-              © {new Date().getFullYear()} RentBridge Nigeria Ltd. All Rights Reserved. •{' '}
+              © {new Date().getFullYear()} OgaHomes Nigeria Ltd. All Rights Reserved. •{' '}
               <Link href="/privacy" className="text-[#8AE0B3] hover:underline font-semibold cursor-pointer">
                 Privacy Policy & Anti-Agent Shield
               </Link>
