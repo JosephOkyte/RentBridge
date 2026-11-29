@@ -33,7 +33,7 @@ export default function AboutSection({ onExploreVacancies }) {
       role: 'Verified Property Owner (Landlord)',
       location: 'Admiralty Way, Lekki Phase 1',
       saved: '₦1,400,000 saved in agency cuts',
-      quote: 'Listed my 4-bedroom semi-detached duplex directly. Within 48 hours, RentBridge audited my registered Deed of Assignment and published it live. I closed a deal with a vetted corporate tenant and kept 100% of my ₦14,000,000 rent without surrendering a 10% cut to roadside brokers.',
+      quote: 'Listed my 4-bedroom semi-detached duplex directly. Within 48 hours, OgaHomes audited my registered Deed of Assignment and published it live. I closed a deal with a vetted corporate tenant and kept 100% of my ₦14,000,000 rent without surrendering a 10% cut to roadside brokers.',
       verifiedDeed: 'C of O / Deed Audited'
     },
     {
@@ -41,7 +41,7 @@ export default function AboutSection({ onExploreVacancies }) {
       role: 'Verified Renter (Tenant)',
       location: 'Wuse 2 Commercial Axis, Abuja',
       saved: '₦45,000 saved on inspection fees',
-      quote: 'After wasting ₦45,000 on roadside agents demanding registration fees and fuel money for locked houses, RentBridge was a breath of fresh air. I picked an inspection date, received my official 6-digit compound gate pass instantly via WhatsApp, and viewed the apartment for strictly ₦0.',
+      quote: 'After wasting ₦45,000 on roadside agents demanding registration fees and fuel money for locked houses, OgaHomes was a breath of fresh air. I picked an inspection date, received my official 6-digit compound gate pass instantly via WhatsApp, and viewed the apartment for strictly ₦0.',
       verifiedDeed: '₦0 Inspection Guarantee'
     },
     {
@@ -49,7 +49,7 @@ export default function AboutSection({ onExploreVacancies }) {
       role: 'Retained Estate Legal Counsel',
       location: 'Old GRA, Port Harcourt',
       saved: 'Zero broker markup disputes',
-      quote: 'Managing family estate properties was a nightmare with freelance agents inflating annual rent by 15% behind our backs. On RentBridge, my Supreme Court enrollment number was verified in one afternoon. Our lease terms remain 100% transparent and legally protected.',
+      quote: 'Managing family estate properties was a nightmare with freelance agents inflating annual rent by 15% behind our backs. On OgaHomes, my Supreme Court enrollment number was verified in one afternoon. Our lease terms remain 100% transparent and legally protected.',
       verifiedDeed: 'Supreme Court Roll Verified'
     }
   ];
@@ -66,7 +66,7 @@ export default function AboutSection({ onExploreVacancies }) {
         <div className="text-center max-w-3xl mx-auto space-y-3 mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EBF2ED] text-[#2D5A43] border border-[#2D5A43]/20 text-xs font-bold uppercase tracking-wider">
             <HeartHandshake className="w-4 h-4" />
-            <span>About RentBridge</span>
+            <span>About OgaHomes</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#151816] tracking-tight">
             Eradicating the "Agent Pandemic" in Nigerian Real Estate
@@ -89,7 +89,7 @@ export default function AboutSection({ onExploreVacancies }) {
                 Prospective tenants were forced to pay illegal ₦5,000–₦10,000 "registration" and inspection transport fees just to view substandard apartments. When an agreement was reached, rogue street brokers slapped on exorbitant 10% agency fees, 10% legal agreement fees, and endless unverified markups—pocketing hundreds of thousands of Naira for spaces they didn’t own or manage.
               </p>
               <p>
-                <strong>RentBridge was born to smash this broken status quo.</strong> We built an institutional digital bridge connecting vetted tenants directly with authentic Landlords, resident Caretakers, and retained Legal Custodians. By verifying land titles against state deed registries and enforcing zero viewing charges, we restore dignity, honesty, and financial sanity to Nigerian leasing.
+                <strong>OgaHomes was born to smash this broken status quo.</strong> We built an institutional digital bridge connecting vetted tenants directly with authentic Landlords, resident Caretakers, and retained Legal Custodians. By verifying land titles against state deed registries and enforcing zero viewing charges, we restore dignity, honesty, and financial sanity to Nigerian leasing.
               </p>
             </div>
 
@@ -151,7 +151,7 @@ export default function AboutSection({ onExploreVacancies }) {
 
               <div className="p-4 rounded-2xl bg-black/30 border border-white/10 text-xs text-[#E2D7C8] space-y-1">
                 <p className="font-bold text-white flex items-center gap-1.5">
-                  <Target className="w-4 h-4 text-[#8AE0B3]" /> The RentBridge Pledge
+                  <Target className="w-4 h-4 text-[#8AE0B3]" /> The OgaHomes Pledge
                 </p>
                 <p className="text-[11px] leading-relaxed">
                   We pledge that no user will ever pay a middleman cut or be extorted to see an apartment on this platform.
