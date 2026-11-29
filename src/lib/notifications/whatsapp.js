@@ -1,5 +1,5 @@
 /**
- * RentBridge Nigeria - WhatsApp Notification & Deep-Link Utility
+ * OgaHomes Nigeria - WhatsApp Notification & Deep-Link Utility
  * 
  * Supports:
  * 1. Direct 1-click wa.me URLs for peer-to-peer mobile & web WhatsApp chat.
@@ -56,7 +56,7 @@ export async function sendWhatsAppMessage({ phone, message }) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           to: normalizedPhone,
-          from: process.env.TERMII_SENDER_ID || 'RentBridge',
+          from: process.env.TERMII_SENDER_ID || 'OgaHomes',
           sms: message,
           type: 'plain',
           channel: 'whatsapp',
@@ -96,7 +96,7 @@ export async function sendWhatsAppMessage({ phone, message }) {
   }
 
   // 3. Fallback: Log for developer inspection (ensures 0 crash guarantee)
-  console.log(`[RentBridge WhatsApp Dispatch to +${normalizedPhone}]:\n${message}\n---`);
+  console.log(`[OgaHomes WhatsApp Dispatch to +${normalizedPhone}]:\n${message}\n---`);
   return { 
     success: true, 
     provider: 'simulated_fallback', 
@@ -113,7 +113,7 @@ export async function sendWhatsAppMessage({ phone, message }) {
  * 1. Viewing Request (Sent to Lister)
  */
 export function formatViewingRequestWhatsApp({ listerName, tenantName, tenantPhone, propertyTitle, scheduledDate, timeSlot }) {
-  return `🏡 *RentBridge Physical Viewing Request*
+  return `🏡 *OgaHomes Physical Viewing Request*
 
 Hello ${listerName || 'Property Custodian'},
 
@@ -123,16 +123,16 @@ Prospective tenant *${tenantName}* has booked a free physical inspection for:
 ⏰ *Time:* ${timeSlot}
 📞 *Tenant Phone:* ${tenantPhone}
 
-Please sign in to your RentBridge Lister Dashboard or reply here to confirm compound security clearance.
+Please sign in to your OgaHomes Lister Dashboard or reply here to confirm compound security clearance.
 
-_RentBridge Nigeria • ₦0 Viewing Fees Guaranteed_`;
+_OgaHomes Nigeria • ₦0 Viewing Fees Guaranteed_`;
 }
 
 /**
  * 2. Gate Pass / Viewing Confirmed (Sent to Tenant)
  */
 export function formatGatePassWhatsApp({ tenantName, propertyTitle, address, scheduledDate, timeSlot, custodianName, custodianPhone, passCode }) {
-  return `🎟️ *RentBridge Official Gate Pass*
+  return `🎟️ *OgaHomes Official Gate Pass*
 
 Hello ${tenantName},
 Your physical inspection is 100% CONFIRMED:
@@ -154,7 +154,7 @@ Never pay gate fees, transport allowance, or registration fees to view this hous
  * 3. Alternate Time Proposed (Sent to Tenant)
  */
 export function formatAlternateTimeWhatsApp({ tenantName, custodianName, propertyTitle, originalDate, proposedDate, proposedSlot }) {
-  return `🔄 *RentBridge Schedule Update*
+  return `🔄 *OgaHomes Schedule Update*
 
 Hello ${tenantName},
 Regarding your inspection of *${propertyTitle}*, custodian *${custodianName}* is unavailable on ${originalDate}.
@@ -180,14 +180,14 @@ Congratulations! *${propertyTitle}* in *${city}* has completed Phase 1 Deed & Ph
 ✅ 0% Middleman Commission Guaranteed
 
 Prospective tenants can now book direct ₦0-fee viewings. Check your dashboard:
-https://rentbridge.ng/dashboard/landlord`;
+https://ogahomes.ng/dashboard/landlord`;
 }
 
 /**
  * 5. Revision Required (Sent to Lister)
  */
 export function formatRevisionNeededWhatsApp({ listerName, propertyTitle, feedbackNotes }) {
-  return `⚠️ *RentBridge Compliance Update*
+  return `⚠️ *OgaHomes Compliance Update*
 
 Hello ${listerName},
 Our verification officer reviewed your listing submission for *${propertyTitle}*.
@@ -196,7 +196,7 @@ Our verification officer reviewed your listing submission for *${propertyTitle}*
 "${feedbackNotes}"
 
 Please update your draft on your dashboard so we can approve your listing:
-https://rentbridge.ng/dashboard/properties`;
+https://ogahomes.ng/dashboard/properties`;
 }
 
 /**
@@ -212,7 +212,7 @@ A tenant reported an illegal fee demand:
 📝 *Complaint:* "${notes}"
 
 Immediate action required on Citadel Admin Desk:
-https://rentbridge.ng/dashboard/admin`;
+https://ogahomes.ng/dashboard/admin`;
 }
 
 /**
@@ -225,7 +225,7 @@ Hello ${listerName},
 Your unsubmitted listing draft *${propertyTitle}* will expire in *${daysRemaining} days*.
 
 To maintain marketplace freshness, inactive drafts are automatically cleaned up after 30 days. Log in to finish submitting your verification photos:
-https://rentbridge.ng/dashboard/properties`;
+https://ogahomes.ng/dashboard/properties`;
 }
 
 /**
@@ -233,17 +233,17 @@ https://rentbridge.ng/dashboard/properties`;
  */
 export function formatWelcomeWhatsApp({ fullName, role }) {
   const roleTitle = role === 'tenant' ? 'Tenant' : role === 'landlord' ? 'Landlord' : role === 'lawyer' ? 'Legal Counsel' : 'Caretaker';
-  return `👋 *Welcome to RentBridge Nigeria!*
+  return `👋 *Welcome to OgaHomes Nigeria!*
 
 Hello ${fullName},
 Your account has been confirmed as a *Verified ${roleTitle}*.
 
-RentBridge operates strictly across Lagos, Abuja, Port Harcourt, and Enugu with:
+OgaHomes operates strictly across Lagos, Abuja, Port Harcourt, and Enugu with:
 ✅ ₦0 Physical Inspection Fees
 ✅ Direct Landlord & Custodian Matchmaking
 ✅ Zero Street Agent Extortion
 
-Explore your dashboard: https://rentbridge.ng/dashboard`;
+Explore your dashboard: https://ogahomes.ng/dashboard`;
 }
 
 /**
@@ -268,7 +268,7 @@ Please alert estate security or gate men to expect the visitor with this pass co
  * 10. Morning-of Viewing Reminder (Sent at 8:00 AM on Viewing Day)
  */
 export function formatMorningInspectionReminderWhatsApp({ name, propertyTitle, address, timeSlot, counterpartName, counterpartPhone, passCode, isTenant }) {
-  return `⏰ *RentBridge Morning Viewing Alert*
+  return `⏰ *OgaHomes Morning Viewing Alert*
 
 Good morning ${name},
 You have a physical inspection scheduled for *TODAY*!
@@ -278,7 +278,7 @@ You have a physical inspection scheduled for *TODAY*!
 ⏰ *Time:* ${timeSlot}
 👤 *${isTenant ? 'Verified Custodian' : 'Prospective Tenant'}:* ${counterpartName} (${counterpartPhone})
 ${passCode ? `🔑 *Gate Pass Code:* *${passCode}*\n` : ''}
-${isTenant ? '⚠️ *REMINDER:* Physical inspections are 100% free on RentBridge. Never pay money at the gate.' : 'Please ensure the house is accessible and gate security is alerted.'}`;
+${isTenant ? '⚠️ *REMINDER:* Physical inspections are 100% free on OgaHomes. Never pay money at the gate.' : 'Please ensure the house is accessible and gate security is alerted.'}`;
 }
 
 /**
@@ -294,14 +294,14 @@ Regarding your recent viewing of *${propertyTitle}*:
 • Reply *NO* if it was 100% free as promised.
 • Reply *YES* if any money was demanded so we can freeze the listing immediately.
 
-_RentBridge Nigeria Anti-Extortion Desk_`;
+_OgaHomes Nigeria Anti-Extortion Desk_`;
 }
 
 /**
  * 12. Tenancy Lease Receipt & Zero-Agent Confirmation
  */
 export function formatTenancyReceiptWhatsApp({ tenantName, landlordName, propertyTitle, annualRent, leaseStart, leaseEnd }) {
-  return `📄 *Official RentBridge Tenancy Receipt*
+  return `📄 *Official OgaHomes Tenancy Receipt*
 
 Congratulations *${tenantName}*!
 Your lease for *${propertyTitle}* with *${landlordName}* is confirmed.
@@ -310,7 +310,7 @@ Your lease for *${propertyTitle}* with *${landlordName}* is confirmed.
 🤝 *Agent Commission:* ₦0 (0% Zero Middleman Guarantee)
 🗓 *Tenancy Period:* ${leaseStart} to ${leaseEnd}
 
-Your official agreement is archived in your RentBridge Legal Vault.`;
+Your official agreement is archived in your OgaHomes Legal Vault.`;
 }
 
 /**
@@ -322,5 +322,5 @@ export function formatRentRenewalWhatsApp({ name, propertyTitle, expiryDate, cou
 Hello ${name},
 Your tenancy term for *${propertyTitle}* expires on *${expiryDate}*.
 
-Contact *${counterpartName}* (${counterpartPhone}) to begin early renewal discussions. All lease renewals on RentBridge remain 100% free of middleman commissions.`;
+Contact *${counterpartName}* (${counterpartPhone}) to begin early renewal discussions. All lease renewals on OgaHomes remain 100% free of middleman commissions.`;
 }

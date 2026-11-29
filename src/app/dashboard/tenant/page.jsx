@@ -183,7 +183,7 @@ export default function TenantDashboardPage() {
           </div>
           <div>
             <h4 className="text-sm font-extrabold text-[#151816]">
-              RentBridge ₦0 Viewing Fee Protection
+              OgaHomes ₦0 Viewing Fee Protection
             </h4>
             <p className="text-xs text-[#4B524D] mt-0.5">
               If any landlord, lawyer, or caretaker requests an "inspection fee", "fuel fee", or "gate registration fee", report it immediately.

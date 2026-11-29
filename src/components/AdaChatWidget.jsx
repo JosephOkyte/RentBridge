@@ -28,7 +28,7 @@ const INITIAL_MESSAGES = [
   {
     id: 'msg-welcome',
     role: 'ada',
-    content: "Hi, My name is Ada, the AI assistant. Welcome to RentBridge! How may I assist you today?",
+    content: "Hi, My name is Ada, the AI assistant. Welcome to OgaHomes! How may I assist you today?",
     properties: [],
   },
 ];
@@ -37,7 +37,7 @@ const QUICK_PILLS = [
   { label: '🏠 1. Residential', prompt: 'I am looking for residential apartments to rent in Lagos, Abuja, or Port Harcourt' },
   { label: '🏢 2. Commercial', prompt: 'I need a commercial office or shop space' },
   { label: '🔨 3. Wanted Board', prompt: 'Tell me about the Wanted Seeker Matchboard and how to post a housing request' },
-  { label: '🎟️ 4. Free Pass', prompt: 'How does the free physical inspection and official gate pass code work on RentBridge?' },
+  { label: '🎟️ 4. Free Pass', prompt: 'How does the free physical inspection and official gate pass code work on OgaHomes?' },
   { label: '💬 WhatsApp', isWhatsApp: true },
 ];
 
@@ -245,7 +245,7 @@ export default function AdaChatWidget() {
 
           <button
             onClick={() => setIsOpen(true)}
-            aria-label="Open RentBridge AI Concierge"
+            aria-label="Open OgaHomes AI Concierge"
             className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#15803D] hover:bg-[#166534] text-white p-0.5 shadow-2xl hover:scale-105 active:scale-95 transition-all flex items-center justify-center cursor-pointer border-2 border-white relative overflow-hidden group">
             
             {/* Robot/Bot Avatar Circle */}
@@ -278,7 +278,7 @@ export default function AdaChatWidget() {
 
               <div>
                 <h3 className="font-bold text-sm tracking-tight text-white leading-tight">
-                  Ada • RentBridge AI
+                  Ada • OgaHomes AI
                 </h3>
                 <div className="flex items-center gap-1.5 text-[11px] text-emerald-100 font-medium">
                   <span className="w-2 h-2 rounded-full bg-emerald-200"></span>

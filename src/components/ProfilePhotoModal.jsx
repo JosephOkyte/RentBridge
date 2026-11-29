@@ -67,7 +67,7 @@ export default function ProfilePhotoModal({ isOpen, onClose, onPhotoUpdated }) {
         onClose();
       }, 1500);
     } catch (err) {
-      console.error('[RentBridge Photo Upload Error]:', err);
+      console.error('[OgaHomes Photo Upload Error]:', err);
       setErrorMsg(err.message || 'Failed to upload photo. Please check your connection and try again.');
     } finally {
       setUploading(false);

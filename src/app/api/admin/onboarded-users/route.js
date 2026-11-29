@@ -71,7 +71,7 @@ async function fetchSheetData(sheetName) {
     const res = await fetch(url, {
       next: { revalidate: 30 }, // Cache for 30s
       headers: {
-        'User-Agent': 'RentBridge-Citadel-Monitor/2.0'
+        'User-Agent': 'OgaHomes-Citadel-Monitor/2.0'
       }
     });
 
@@ -127,7 +127,7 @@ export async function GET() {
     // Role-based Access Control Check
     const email = user.primaryEmailAddress?.emailAddress || '';
     const isClerkAdmin = user.publicMetadata?.role === 'admin';
-    const isAdminEmail = email.endsWith('@rentbridge.ng') || email === 'admin@rentbridge.ng' || email === 'josephokyte@gmail.com';
+    const isAdminEmail = email.endsWith('@ogahomes.ng') || email === 'admin@ogahomes.ng' || email === 'josephokyte@gmail.com';
 
     let isAdmin = isClerkAdmin || isAdminEmail;
 
@@ -211,7 +211,7 @@ export async function GET() {
         phoneFormatted: phoneInfo.formatted,
         phoneDial: phoneInfo.dial,
         category: prof.role ? prof.role.charAt(0).toUpperCase() + prof.role.slice(1) : 'Tenant',
-        note: 'Verified Direct Intake (Synced via RentBridge Portal)',
+        note: 'Verified Direct Intake (Synced via OgaHomes Portal)',
       });
     }
 

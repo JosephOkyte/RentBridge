@@ -103,13 +103,13 @@ export default function ListPropertyModal({ isOpen, onClose }) {
 
       const data = await res.json();
       if (!res.ok) {
-        throw new Error(data.error || 'Failed to save draft to RentBridge database');
+        throw new Error(data.error || 'Failed to save draft to OgaHomes database');
       }
 
       // 5. Success Confirmation Flow
       setDraftSaved(true);
     } catch (err) {
-      console.error('[RentBridge Save Draft Error]:', err);
+      console.error('[OgaHomes Save Draft Error]:', err);
       setUploadError(err.message || 'A network error occurred while saving your draft. Please try again.');
     } finally {
       setDraftLoading(false);
@@ -272,7 +272,7 @@ export default function ListPropertyModal({ isOpen, onClose }) {
       // 5. Success Confirmation Flow
       setSubmitted(true);
     } catch (err) {
-      console.error('[RentBridge Submit Property Error]:', err);
+      console.error('[OgaHomes Submit Property Error]:', err);
       setUploadError(err.message || 'A network error occurred while submitting for verification. Please try again.');
     } finally {
       setLoading(false);
@@ -290,7 +290,7 @@ export default function ListPropertyModal({ isOpen, onClose }) {
               <ShieldCheck className="w-4 h-4" />
               <span>Lister Portal</span>
             </div>
-            <h3 className="text-xl font-extrabold text-[#151816] mt-0.5">List Your Vacancy on RentBridge</h3>
+            <h3 className="text-xl font-extrabold text-[#151816] mt-0.5">List Your Vacancy on OgaHomes</h3>
           </div>
           <button
             onClick={onClose}
@@ -719,7 +719,7 @@ export default function ListPropertyModal({ isOpen, onClose }) {
               )}
 
               <p className="text-[11px] text-[#4B524D] pt-1">
-                Notice: RentBridge strict compliance policy rejects any street agency middlemen. Listings are reviewed within 24 hours.
+                Notice: OgaHomes strict compliance policy rejects any street agency middlemen. Listings are reviewed within 24 hours.
               </p>
             </div>
 

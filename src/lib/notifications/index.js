@@ -1,5 +1,5 @@
 /**
- * RentBridge Unified Notification Dispatcher
+ * OgaHomes Unified Notification Dispatcher
  * Dispatches HTML Emails (Resend) and WhatsApp alerts in parallel.
  * Guaranteed zero-crash: wraps all channels in Promise.allSettled and catches errors gracefully.
  */
@@ -440,7 +440,7 @@ export async function notifyExtortionReported({
 
   tasks.push(
     sendFraudReportAlertEmail({
-      adminEmail: adminEmail || process.env.ADMIN_ALERT_EMAIL || 'admin@rentbridge.ng',
+      adminEmail: adminEmail || process.env.ADMIN_ALERT_EMAIL || 'admin@ogahomes.ng',
       propertyTitle,
       listerName,
       tenantName,
@@ -675,7 +675,7 @@ export async function notifyAccountBlacklisted({
   }
 
   if (userPhone) {
-    const waMsg = `🚨 *RentBridge Account Frozen & Blacklisted*\n\nHello ${userName},\nYour account has been blacklisted for violating our ₦0 inspection fee guarantee: "${reason}". Contact compliance@rentbridge.ng for appeals.`;
+    const waMsg = `🚨 *OgaHomes Account Frozen & Blacklisted*\n\nHello ${userName},\nYour account has been blacklisted for violating our ₦0 inspection fee guarantee: "${reason}". Contact compliance@ogahomes.ng for appeals.`;
     tasks.push(sendWhatsAppMessage({ phone: userPhone, message: waMsg }));
   }
 

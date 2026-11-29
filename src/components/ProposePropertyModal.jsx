@@ -94,14 +94,14 @@ export default function ProposePropertyModal({
 
       const data = await res.json();
       if (!res.ok) {
-        throw new Error(data.error || 'Failed to submit property proposal to RentBridge database.');
+        throw new Error(data.error || 'Failed to submit property proposal to OgaHomes database.');
       }
 
       // 5. Success Confirmation Flow
       setSubmittedProposal(data.proposal);
       if (onSuccess) onSuccess(data.proposal);
     } catch (err) {
-      console.error('[RentBridge Proposal Submit Error]:', err);
+      console.error('[OgaHomes Proposal Submit Error]:', err);
       setErrorMessage(err.message || 'Something went wrong submitting your proposal. Please try again.');
     } finally {
       setLoading(false);

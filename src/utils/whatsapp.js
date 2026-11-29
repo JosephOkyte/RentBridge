@@ -1,7 +1,7 @@
 import React from 'react';
 
 /**
- * RentBridge WhatsApp Channel Utilities
+ * OgaHomes WhatsApp Channel Utilities
  * Centralized configuration - does not reveal raw phone numbers in the UI.
  */
 
@@ -12,7 +12,7 @@ export const WHATSAPP_WEBHOOK_URL =
   process.env.NEXT_PUBLIC_WHATSAPP_WEBHOOK_URL || 
   'https://prime-tech-hub.duckdns.org/webhook/ca680578-b0bb-455b-9495-a9d11e8c93d2';
 
-export const DEFAULT_WHATSAPP_MESSAGE = "Hello Ada, I am browsing vacancies on RentBridge and would like assistance.";
+export const DEFAULT_WHATSAPP_MESSAGE = "Hello Ada, I am browsing vacancies on OgaHomes and would like assistance.";
 
 export function getWhatsAppDeepLink(customMessage = DEFAULT_WHATSAPP_MESSAGE) {
   if (!CLEAN_DIGITS) return '#';

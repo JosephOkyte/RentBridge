@@ -41,7 +41,7 @@ export default function DashboardIndexRouter() {
 
         // 2. Check if admin by clerk metadata or primary email
         const email = user.primaryEmailAddress?.emailAddress;
-        if (user.publicMetadata?.role === 'admin' || email?.endsWith('@rentbridge.ng') || email === 'josephokyte@gmail.com') {
+        if (user.publicMetadata?.role === 'admin' || email?.endsWith('@ogahomes.ng') || email === 'josephokyte@gmail.com') {
           router.replace('/dashboard/admin');
           return;
         }
@@ -49,10 +49,10 @@ export default function DashboardIndexRouter() {
         // 3. Check if role was pre-selected at /get-started (stored in Clerk metadata or cookie)
         let intendedRole = user.unsafeMetadata?.role || user.publicMetadata?.role;
         if (!intendedRole && typeof document !== 'undefined') {
-          const cookieMatch = document.cookie.match(/rentbridge_intended_role=([^;]+)/);
+          const cookieMatch = document.cookie.match(/ogahomes_intended_role=([^;]+)/);
           if (cookieMatch) intendedRole = cookieMatch[1];
           if (!intendedRole && typeof localStorage !== 'undefined') {
-            intendedRole = localStorage.getItem('rentbridge_role');
+            intendedRole = localStorage.getItem('ogahomes_role');
           }
         }
 
@@ -90,7 +90,7 @@ export default function DashboardIndexRouter() {
     <div className="min-h-[60vh] flex flex-col items-center justify-center space-y-4">
       <div className="w-12 h-12 rounded-full border-4 border-[#2D5A43] border-t-transparent animate-spin"></div>
       <div className="text-center space-y-1">
-        <p className="text-sm font-bold text-[#151816]">Routing to your dedicated RentBridge portal...</p>
+        <p className="text-sm font-bold text-[#151816]">Routing to your dedicated OgaHomes portal...</p>
         <p className="text-xs text-[#8F8372]">Direct Nigerian real estate • Strictly ₦0 middleman fees</p>
       </div>
     </div>

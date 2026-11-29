@@ -58,7 +58,7 @@ export default function Navbar({ onOpenListModal, onNavigateToSection }) {
             <div>
               <div className="flex items-center gap-1">
                 <span className="text-xl sm:text-2xl font-black tracking-tight text-[#151816]">
-                  Rent<span className="text-[#2D5A43]">Bridge</span>
+                  Oga<span className="text-[#2D5A43]">Homes</span>
                 </span>
                 <span className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-[#EBF2ED] text-[#2D5A43] border border-[#2D5A43]/20">
                   NG
@@ -179,7 +179,7 @@ export default function Navbar({ onOpenListModal, onNavigateToSection }) {
               onClick={() => handleNav('about')} 
               className="px-3 py-1.5 rounded-xl text-xs font-bold text-[#151816] bg-[#F5EFEB] hover:bg-white hover:text-[#2D5A43] active:bg-[#2D5A43] active:text-white border border-[#E8DFC8] transition-all flex items-center gap-1.5 shrink-0 whitespace-nowrap cursor-pointer">
               <Info className="w-3.5 h-3.5 text-[#2D5A43]" />
-              <span>About RentBridge</span>
+              <span>About OgaHomes</span>
             </button>
           </nav>
         </div>
@@ -252,7 +252,7 @@ export default function Navbar({ onOpenListModal, onNavigateToSection }) {
             onClick={() => { handleNav('about'); setMobileMenuOpen(false); }}
             className="w-full text-left py-3 px-3 rounded-xl text-sm font-bold text-[#151816] hover:bg-[#F5EFEB] flex items-center gap-2.5 cursor-pointer">
             <Info className="w-4 h-4 text-[#2D5A43]" />
-            <span>About RentBridge</span>
+            <span>About OgaHomes</span>
           </button>
           <div className="pt-2">
             <button

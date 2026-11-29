@@ -78,7 +78,7 @@ export async function POST(request) {
       propertyTitle,
       listerName,
       listerPhone,
-      listerEmail = 'landlord@rentbridge.ng',
+      listerEmail = 'landlord@ogahomes.ng',
       scheduledDate,
       timeSlot,
       notes = '',
@@ -324,9 +324,9 @@ export async function PATCH(request) {
         console.warn('[Supabase DB notice]:', dbErr.message);
       }
 
-      // Notify RentBridge Compliance Desk via Email + WhatsApp
+      // Notify OgaHomes Compliance Desk via Email + WhatsApp
       await notifyExtortionReported({
-        adminEmail: process.env.ADMIN_ALERT_EMAIL || 'admin@rentbridge.ng',
+        adminEmail: process.env.ADMIN_ALERT_EMAIL || 'admin@ogahomes.ng',
         adminPhone: process.env.ADMIN_WHATSAPP_PHONE,
         propertyTitle: propertyTitle || 'Reported Listing',
         listerName: listerName || 'Accused Custodian',
@@ -336,7 +336,7 @@ export async function PATCH(request) {
 
       return NextResponse.json({
         success: true,
-        message: 'Your report has been escalated to RentBridge compliance desk. This listing is under immediate review.',
+        message: 'Your report has been escalated to OgaHomes compliance desk. This listing is under immediate review.',
       });
     }
 

@@ -78,7 +78,7 @@ export default function PrivacyPolicyPage() {
           </h1>
 
           <p className="text-sm sm:text-base text-[#D4CEC3] leading-relaxed max-w-3xl">
-            RentBridge is engineered from the ground up to eliminate middleman extortion and data harvesting. This document outlines how we protect tenant identities, encrypt landlord title deeds, secure WhatsApp communications, and guarantee zero lead sales to roadside brokers.
+            OgaHomes is engineered from the ground up to eliminate middleman extortion and data harvesting. This document outlines how we protect tenant identities, encrypt landlord title deeds, secure WhatsApp communications, and guarantee zero lead sales to roadside brokers.
           </p>
 
           <div className="pt-2 flex flex-wrap items-center gap-4 text-xs text-[#8F8372]">
@@ -123,10 +123,10 @@ export default function PrivacyPolicyPage() {
             <div className="pt-3 border-t border-[#E8DFC8] text-[11px] text-[#8F8372] space-y-1">
               <p>Need urgent legal assistance?</p>
               <a
-                href="mailto:support@rentbridge.ng"
+                href="mailto:support@ogahomes.ng"
                 className="font-bold text-[#2D5A43] hover:underline flex items-center gap-1">
                 <Mail className="w-3 h-3" />
-                <span>support@rentbridge.ng</span>
+                <span>support@ogahomes.ng</span>
               </a>
             </div>
           </aside>
@@ -191,7 +191,7 @@ export default function PrivacyPolicyPage() {
               </h2>
               <div className="space-y-2.5 text-xs sm:text-sm text-[#4B524D] leading-relaxed">
                 <p>
-                  RentBridge Nigeria Ltd. (&ldquo;RentBridge&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) is committed to honoring and maintaining the highest standard of personal data privacy. We operate in full compliance with the <strong>Nigeria Data Protection Act (NDPA) 2023</strong> and the <strong>Nigeria Data Protection Regulation (NDPR)</strong>, under the regulatory authority of the Nigeria Data Protection Commission (NDPC).
+                  OgaHomes Nigeria Ltd. (&ldquo;OgaHomes&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) is committed to honoring and maintaining the highest standard of personal data privacy. We operate in full compliance with the <strong>Nigeria Data Protection Act (NDPA) 2023</strong> and the <strong>Nigeria Data Protection Regulation (NDPR)</strong>, under the regulatory authority of the Nigeria Data Protection Commission (NDPC).
                 </p>
                 <p>
                   For international users, including Nigerian expatriates and diaspora members renting or leasing property from the United Kingdom, North America, or Europe, we align our baseline technical protections with globally recognized principles of data minimization, lawful processing, and purpose limitation.
@@ -269,7 +269,7 @@ export default function PrivacyPolicyPage() {
                 </h2>
                 <div className="space-y-2 text-xs sm:text-sm text-[#E2D7C8] leading-relaxed">
                   <p>
-                    Unlike traditional classified ad sites, RentBridge operates on an absolute <strong>Zero-Broker Monetization Principle</strong>:
+                    Unlike traditional classified ad sites, OgaHomes operates on an absolute <strong>Zero-Broker Monetization Principle</strong>:
                   </p>
                   <p className="font-bold text-white">
                     We do NOT sell, lease, rent, trade, or relay your personal phone numbers, email addresses, or tenancy requirements to any third-party real estate broker syndicates, call centers, or telemarketing agents.
@@ -349,7 +349,7 @@ export default function PrivacyPolicyPage() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                   <div className="p-3.5 rounded-xl bg-[#FBF9F5] border border-[#E8DFC8]">
                     <strong className="text-[#151816] block mb-0.5">• Right to Access:</strong>
-                    <span>Request an electronic copy of all personal listings, booking tickets, and profile records stored on RentBridge.</span>
+                    <span>Request an electronic copy of all personal listings, booking tickets, and profile records stored on OgaHomes.</span>
                   </div>
                   <div className="p-3.5 rounded-xl bg-[#FBF9F5] border border-[#E8DFC8]">
                     <strong className="text-[#151816] block mb-0.5">• Right to Rectification:</strong>
@@ -365,7 +365,7 @@ export default function PrivacyPolicyPage() {
                   </div>
                 </div>
                 <p className="text-xs pt-1">
-                  To exercise any of these rights, email our team directly at <a href="mailto:support@rentbridge.ng" className="text-[#2D5A43] font-bold hover:underline">support@rentbridge.ng</a>. Requests are processed within 72 hours.
+                  To exercise any of these rights, email our team directly at <a href="mailto:support@ogahomes.ng" className="text-[#2D5A43] font-bold hover:underline">support@ogahomes.ng</a>. Requests are processed within 72 hours.
                 </p>
               </div>
             </section>
@@ -377,11 +377,11 @@ export default function PrivacyPolicyPage() {
               </h2>
               <div className="space-y-2.5 text-xs sm:text-sm text-[#4B524D] leading-relaxed">
                 <p>
-                  RentBridge utilizes strictly essential and functional session tokens:
+                  OgaHomes utilizes strictly essential and functional session tokens:
                 </p>
                 <ul className="list-disc pl-5 space-y-1 text-xs">
                   <li><strong>Authentication Cookies:</strong> Managed via Clerk to keep you securely signed in to your Tenant or Landlord dashboard.</li>
-                  <li><strong>Role Preference Cookies:</strong> E.g., <code>rentbridge_intended_role</code> to remember your selected persona during onboarding.</li>
+                  <li><strong>Role Preference Cookies:</strong> E.g., <code>ogahomes_intended_role</code> to remember your selected persona during onboarding.</li>
                   <li><strong>Zero Third-Party Advertising Trackers:</strong> We do not load intrusive ad-tech tracking pixels, third-party data broker scripts, or behavior profiling cookies.</li>
                 </ul>
               </div>
@@ -408,8 +408,8 @@ export default function PrivacyPolicyPage() {
               <div className="p-4 rounded-2xl bg-white/10 border border-white/15 space-y-2 text-xs">
                 <div className="flex items-center gap-2">
                   <strong className="text-white">Email Contact:</strong>
-                  <a href="mailto:support@rentbridge.ng" className="text-[#8AE0B3] font-mono hover:underline">
-                    support@rentbridge.ng
+                  <a href="mailto:support@ogahomes.ng" className="text-[#8AE0B3] font-mono hover:underline">
+                    support@ogahomes.ng
                   </a>
                   <span className="text-[10px] bg-white/20 px-2 py-0.5 rounded text-white font-medium">Placeholder Official</span>
                 </div>
@@ -428,7 +428,7 @@ export default function PrivacyPolicyPage() {
               </div>
 
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#8F8372]">
-                <span>RentBridge Nigeria Ltd. • Registered under Nigerian Tenancy & Data Privacy Laws</span>
+                <span>OgaHomes Nigeria Ltd. • Registered under Nigerian Tenancy & Data Privacy Laws</span>
                 <Link
                   href="/"
                   className="px-4 py-2 rounded-xl bg-[#2D5A43] hover:bg-[#8AE0B3] hover:text-[#151816] text-white font-bold transition-all flex items-center gap-1.5 cursor-pointer">

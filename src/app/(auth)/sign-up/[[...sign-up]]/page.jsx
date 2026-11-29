@@ -27,7 +27,7 @@ export default async function SignUpPage({ searchParams }) {
           <div className="w-9 h-9 rounded-xl bg-[#2D5A43] text-white flex items-center justify-center font-black text-lg">
             RB
           </div>
-          <span className="text-2xl font-black text-[#151816] tracking-tight">RentBridge</span>
+          <span className="text-2xl font-black text-[#151816] tracking-tight">OgaHomes</span>
         </div>
 
         {roleMeta ? (

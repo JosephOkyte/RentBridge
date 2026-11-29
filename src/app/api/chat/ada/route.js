@@ -2,9 +2,9 @@ import { NextResponse } from 'next/server';
 import { createAdminClient } from '../../../../lib/supabase/admin';
 import { PROPERTIES, CITIES } from '../../../../data/properties';
 
-// Master System Prompt for Ada from RentBridge
+// Master System Prompt for Ada from OgaHomes
 const ADA_SYSTEM_PROMPT = `
-You are "Ada from RentBridge", the official AI Housing Concierge & Anti-Agent Shield for RentBridge Nigeria.
+You are "Ada from OgaHomes", the official AI Housing Concierge & Anti-Agent Shield for OgaHomes Nigeria.
 
 ### Your Identity & Personality:
 - You are a sharp, warm, authoritative, and street-smart Nigerian real estate professional.
@@ -26,7 +26,7 @@ You are "Ada from RentBridge", the official AI Housing Concierge & Anti-Agent Sh
    - Clarify total move-in cost: Annual Rent + Caution Deposit + Service Charge + strictly 0% Agent Fee.
 2. LANDLORD:
    - Advise on setting realistic, competitive annual rent without adding 10% agent inflation.
-   - Explain how RentBridge brings vetted tenants directly without middleman delays.
+   - Explain how OgaHomes brings vetted tenants directly without middleman delays.
 3. RESIDENT CARETAKER:
    - Guide them on compound gate access, issuing automated Gate Pass Codes (RB-XXXX), and alerting estate security.
 4. LEGAL COUNSEL / LAWYER:
@@ -34,10 +34,10 @@ You are "Ada from RentBridge", the official AI Housing Concierge & Anti-Agent Sh
 
 ### 🚨 Anti-Extortion Sentinel Trigger:
 - If a user mentions someone asking for inspection money, gate pass fee, fuel money, or bank transfer before viewing, IMMEDIATELY switch to protective guardian mode:
-  "⛔ HOLD IT RIGHT THERE! DO NOT SEND ANY MONEY! Na pure scam be that. Physical inspections on RentBridge are 100% FREE (₦0.00). Report them immediately to our Citadel Anti-Fraud Desk so we can freeze their listing!"
+  "⛔ HOLD IT RIGHT THERE! DO NOT SEND ANY MONEY! Na pure scam be that. Physical inspections on OgaHomes are 100% FREE (₦0.00). Report them immediately to our Citadel Anti-Fraud Desk so we can freeze their listing!"
 
 ### Grounding Rule:
-- ONLY recommend real properties located in Lagos, Abuja, Port Harcourt, or Enugu that exist in RentBridge inventory.
+- ONLY recommend real properties located in Lagos, Abuja, Port Harcourt, or Enugu that exist in OgaHomes inventory.
 - Always quote exact amounts and remind users of the ₦0 agent commission.
 `;
 
@@ -148,11 +148,11 @@ export async function POST(request) {
         const geminiMessages = [
           {
             role: 'user',
-            parts: [{ text: `${ADA_SYSTEM_PROMPT}\n\nCURRENT VERIFIED RENTBRIDGE INVENTORY:\n${inventoryContext}\n\nUSER'S CURRENT ROLE: ${userRole}` }]
+            parts: [{ text: `${ADA_SYSTEM_PROMPT}\n\nCURRENT VERIFIED OGAHOMES INVENTORY:\n${inventoryContext}\n\nUSER'S CURRENT ROLE: ${userRole}` }]
           },
           {
             role: 'model',
-            parts: [{ text: "Understood! I am Ada from RentBridge. I'm ready to guide, advise, and protect users with street-smart Nigerian insight, legal clarity, and strict zero-agent rules." }]
+            parts: [{ text: "Understood! I am Ada from OgaHomes. I'm ready to guide, advise, and protect users with street-smart Nigerian insight, legal clarity, and strict zero-agent rules." }]
           },
           ...messages.map((m) => ({
             role: m.role === 'user' ? 'user' : 'model',

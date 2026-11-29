@@ -204,7 +204,7 @@ export default function NewPropertyWizardPage() {
 
       const data = await res.json();
       if (!res.ok) {
-        throw new Error(data.error || 'Failed to save property to RentBridge database.');
+        throw new Error(data.error || 'Failed to save property to OgaHomes database.');
       }
 
       // 5. Success Confirmation Flow
@@ -213,7 +213,7 @@ export default function NewPropertyWizardPage() {
         router.push('/dashboard/properties');
       }, 1500);
     } catch (err) {
-      console.error('[RentBridge Property Save Error]:', err);
+      console.error('[OgaHomes Property Save Error]:', err);
       setErrorMessage(err.message || 'A network error occurred while communicating with the database. Please try again.');
     } finally {
       setLoading(false);

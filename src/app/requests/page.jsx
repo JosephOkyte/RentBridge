@@ -287,7 +287,7 @@ function RequestsContent() {
                 setSearchQuery('');
               },
             }}
-            securityTip="RentBridge shields tenant phone numbers and guarantees ₦0 viewing fees on every proposal."
+            securityTip="OgaHomes shields tenant phone numbers and guarantees ₦0 viewing fees on every proposal."
           />
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">

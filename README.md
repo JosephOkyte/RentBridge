@@ -1,8 +1,8 @@
-# RentBridge
+# OgaHomes
 
 > *"Bridging the gap between landlords and tenants"*
 
-**RentBridge** is a direct real estate marketplace engineered for the Nigerian rental market. Designed to eradicate the "Agent Pandemic", RentBridge directly connects vetted prospective tenants with verified property custodians—**Landlords**, resident **Caretakers**, and retained **Legal Custodians (Lawyers)**—completely eliminating street agents, illegal inspection fees, and arbitrary 10% agency markups.
+**OgaHomes** is a direct real estate marketplace engineered for the Nigerian rental market. Designed to eradicate the "Agent Pandemic", OgaHomes directly connects vetted prospective tenants with verified property custodians—**Landlords**, resident **Caretakers**, and retained **Legal Custodians (Lawyers)**—completely eliminating street agents, illegal inspection fees, and arbitrary 10% agency markups.
 
 ---
 
@@ -51,8 +51,8 @@
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/JosephOkyte/RentBridge.git
-   cd RentBridge
+   git clone https://github.com/JosephOkyte/OgaHomes.git
+   cd OgaHomes
    ```
 
 2. Install dependencies:
@@ -73,4 +73,4 @@
 ---
 
 ## 📄 License
-Private & Proprietary - RentBridge Nigeria Ltd.
+Private & Proprietary - OgaHomes Nigeria Ltd.

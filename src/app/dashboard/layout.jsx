@@ -48,7 +48,7 @@ export default function DashboardLayout({ children }) {
   }, [user]);
 
   const userRole = profile?.role || user?.publicMetadata?.role || 'tenant';
-  const isAdmin = userRole === 'admin' || user?.primaryEmailAddress?.emailAddress?.endsWith('@rentbridge.ng') || user?.publicMetadata?.role === 'admin';
+  const isAdmin = userRole === 'admin' || user?.primaryEmailAddress?.emailAddress?.endsWith('@ogahomes.ng') || user?.publicMetadata?.role === 'admin';
   const isLister = ['landlord', 'lawyer', 'caretaker', 'admin'].includes(userRole);
 
   // Strict role-specific navigation menus
@@ -92,7 +92,7 @@ export default function DashboardLayout({ children }) {
               </div>
               <div>
                 <span className="text-xl font-black text-[#151816] tracking-tight">
-                  Rent<span className="text-[#2D5A43]">Bridge</span>
+                  Oga<span className="text-[#2D5A43]">Homes</span>
                 </span>
                 <span className="block text-[10px] text-[#8F8372] font-semibold uppercase tracking-wider">
                   {isLister ? 'Custodian Suite' : 'Tenant Portal'}

@@ -27,7 +27,7 @@ export async function GET() {
 
     const email = user.primaryEmailAddress?.emailAddress || '';
     const isClerkAdmin = user.publicMetadata?.role === 'admin';
-    const isAdminEmail = email.endsWith('@rentbridge.ng') || email === 'admin@rentbridge.ng' || email === 'josephokyte@gmail.com';
+    const isAdminEmail = email.endsWith('@ogahomes.ng') || email === 'admin@ogahomes.ng' || email === 'josephokyte@gmail.com';
     const isSuperAdmin = isClerkAdmin || isAdminEmail || profile?.role === 'admin';
 
     let finalProfile = profile;

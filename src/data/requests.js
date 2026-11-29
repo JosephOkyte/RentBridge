@@ -1,4 +1,4 @@
-// Seed and Fallback Data for RentBridge Seeker Requests (The Wanted Matchboard)
+// Seed and Fallback Data for OgaHomes Seeker Requests (The Wanted Matchboard)
 
 export const SEED_REQUESTS = [
   {

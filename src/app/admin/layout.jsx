@@ -37,7 +37,7 @@ export default function AdminLayout({ children }) {
                 RB
               </div>
               <span className="font-extrabold text-base tracking-tight text-white">
-                RentBridge <span className="text-[#8AE0B3]">Compliance Operations</span>
+                OgaHomes <span className="text-[#8AE0B3]">Compliance Operations</span>
               </span>
             </Link>
             <span className="hidden sm:inline-block px-2 py-0.5 rounded bg-red-600/30 text-red-400 border border-red-500/40 text-[10px] font-black uppercase tracking-wider">

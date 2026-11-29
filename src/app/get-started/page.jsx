@@ -127,8 +127,8 @@ function GetStartedContent() {
 
     // Persist choice in client cookie & storage for Clerk signup / callback
     if (typeof window !== 'undefined') {
-      document.cookie = `rentbridge_intended_role=${roleId}; path=/; max-age=86400; SameSite=Lax`;
-      localStorage.setItem('rentbridge_role', roleId);
+      document.cookie = `ogahomes_intended_role=${roleId}; path=/; max-age=86400; SameSite=Lax`;
+      localStorage.setItem('ogahomes_role', roleId);
     }
 
     // If user is ALREADY signed into Clerk, save the profile role directly
@@ -172,7 +172,7 @@ function GetStartedContent() {
             </div>
             <div>
               <span className="text-xl sm:text-2xl font-black text-[#151816] tracking-tight">
-                Rent<span className="text-[#2D5A43]">Bridge</span>
+                Oga<span className="text-[#2D5A43]">Homes</span>
               </span>
               <span className="hidden sm:inline-block text-[10px] text-[#8F8372] ml-2 font-semibold">
                 Nigeria's Direct Rental Marketplace
@@ -201,7 +201,7 @@ function GetStartedContent() {
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[#151816]">
             {isListerIntent 
               ? 'Select Your Property Custodian Role' 
-              : 'Select Your RentBridge Identity'}
+              : 'Select Your OgaHomes Identity'}
           </h1>
           <p className="text-sm sm:text-base text-[#4B524D] max-w-2xl mx-auto leading-relaxed">
             To guarantee 100% zero-agent purity and eradicate middleman extortion across Lagos, Abuja, Port Harcourt, and Enugu, every account is strictly locked to its designated role.
@@ -320,7 +320,7 @@ function GetStartedContent() {
             <div className="space-y-0.5">
               <h4 className="text-sm font-black text-white">Strict Middleman Exclusion Policy</h4>
               <p className="text-xs text-[#D4CEC3] leading-relaxed">
-                RentBridge does not support street agents or informal solicitors. A landlord or lawyer who also wishes to rent must create a separate tenant account with a distinct email.
+                OgaHomes does not support street agents or informal solicitors. A landlord or lawyer who also wishes to rent must create a separate tenant account with a distinct email.
               </p>
             </div>
           </div>
@@ -336,7 +336,7 @@ function GetStartedContent() {
 
       {/* Footer */}
       <footer className="border-t border-[#E8DFC8] py-6 bg-white/50 text-center text-xs text-[#8F8372]">
-        <p>© {new Date().getFullYear()} RentBridge Nigeria Ltd. All rights reserved. Zero Middleman Commission Marketplace.</p>
+        <p>© {new Date().getFullYear()} OgaHomes Nigeria Ltd. All rights reserved. Zero Middleman Commission Marketplace.</p>
       </footer>
     </div>
   );

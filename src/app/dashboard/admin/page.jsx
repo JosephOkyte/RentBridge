@@ -158,7 +158,7 @@ export default function AdminDashboardPage() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-white">
-            RentBridge Platform Compliance & Operations
+            OgaHomes Platform Compliance & Operations
           </h1>
           <p className="text-sm sm:text-base text-[#D4CEC3] leading-relaxed">
             Preserve 100% zero-agent purity across Lagos, Abuja, Port Harcourt, and Enugu. Audit photo quotas, verify legal land titles, monitor accounts in stealth mode, and enforce ₦0 inspection fees.
@@ -434,7 +434,7 @@ export default function AdminDashboardPage() {
                   setCityFilter('all');
                 }
               }}
-              tip="All appointments on RentBridge are guaranteed ₦0 inspection fee compliant."
+              tip="All appointments on OgaHomes are guaranteed ₦0 inspection fee compliant."
             />
           </div>
         ) : (
@@ -456,7 +456,7 @@ export default function AdminDashboardPage() {
                   const cleanTenantPhone = (item.tenantPhone || '').replace(/[^\d]/g, '');
                   const normalizedPhone = cleanTenantPhone.startsWith('0') ? '234' + cleanTenantPhone.slice(1) : cleanTenantPhone;
                   const whatsappMsg = encodeURIComponent(
-                    `Hello ${item.tenantName}, this is RentBridge Support regarding your inspection for ${item.propertyTitle} on ${item.scheduledDate} at ${item.timeSlot}. Your official Gate Pass is ${item.gatePass}. Status: ${item.status.toUpperCase()}.`
+                    `Hello ${item.tenantName}, this is OgaHomes Support regarding your inspection for ${item.propertyTitle} on ${item.scheduledDate} at ${item.timeSlot}. Your official Gate Pass is ${item.gatePass}. Status: ${item.status.toUpperCase()}.`
                   );
 
                   return (

@@ -104,7 +104,7 @@ export default function InspectionModal({ property, onClose }) {
           propertyTitle: property.title,
           listerName: property.lister?.name || 'Direct Custodian',
           listerPhone: property.lister?.phone || '',
-          listerEmail: property.lister?.email || 'custodian@rentbridge.ng',
+          listerEmail: property.lister?.email || 'custodian@ogahomes.ng',
           scheduledDate: formData.preferredDate,
           timeSlot: formData.preferredTime,
           notes: formData.notes?.trim() || '',
@@ -116,7 +116,7 @@ export default function InspectionModal({ property, onClose }) {
 
       const data = await res.json();
       if (!res.ok) {
-        throw new Error(data.error || 'Failed to submit inspection request to RentBridge database.');
+        throw new Error(data.error || 'Failed to submit inspection request to OgaHomes database.');
       }
 
       // 5. Success Confirmation Flow with Ingestion ID and Gate Pass
@@ -140,7 +140,7 @@ export default function InspectionModal({ property, onClose }) {
 
       setSubmitted(true);
     } catch (err) {
-      console.error('[RentBridge Inspection Submit Error]:', err);
+      console.error('[OgaHomes Inspection Submit Error]:', err);
       setErrorMessage(
         err.message || 'A network error occurred while securing your viewing slot. Please check your connection and try again.'
       );
@@ -164,7 +164,7 @@ export default function InspectionModal({ property, onClose }) {
     : cleanListerPhone;
 
   const whatsappMessage = encodeURIComponent(
-    `Hello ${submissionData?.listerName || property.lister?.name || 'Custodian'}, I just booked a direct viewing on RentBridge for "${property.title}".\n\n` +
+    `Hello ${submissionData?.listerName || property.lister?.name || 'Custodian'}, I just booked a direct viewing on OgaHomes for "${property.title}".\n\n` +
     `• Booking Ref: ${submissionData?.refId || 'RB-INSP-PENDING'}\n` +
     `• Compound Gate Pass: ${submissionData?.gatePass || 'PASS-VERIFIED'}\n` +
     `• Scheduled Time: ${submissionData?.date || formData.preferredDate} at ${submissionData?.time || formData.preferredTime}\n` +

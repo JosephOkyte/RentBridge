@@ -65,7 +65,7 @@ export default function VerificationGuide() {
             <span>The Trust & Safety Standard</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#151816] tracking-tight">
-            How RentBridge Eliminates Fake Agents & Rental Scams in Nigeria
+            How OgaHomes Eliminates Fake Agents & Rental Scams in Nigeria
           </h2>
           <p className="text-base sm:text-lg text-[#4B524D]">
             In traditional Nigerian real estate, street agents create an opaque barrier of fake photos, double-rent collection, and endless inspection fees. 
@@ -126,7 +126,7 @@ export default function VerificationGuide() {
         <div className="mt-14 bg-white rounded-3xl p-6 sm:p-10 border border-[#E2D7C8] shadow-md">
           <div className="border-b border-[#E8DFC8] pb-6 mb-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
-              <h3 className="text-2xl font-bold text-[#151816]">Who Can List on RentBridge?</h3>
+              <h3 className="text-2xl font-bold text-[#151816]">Who Can List on OgaHomes?</h3>
               <p className="text-sm text-[#4B524D]">We only permit three accredited roles. Click to examine their verification standard:</p>
             </div>
             

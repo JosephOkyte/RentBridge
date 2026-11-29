@@ -76,7 +76,7 @@ function HomeContent() {
           onSearchings={() => handleNavigateToSection('properties')}
         />
 
-        {/* About RentBridge Section */}
+        {/* About OgaHomes Section */}
         <AboutSection
           onExploreVacancies={() => handleNavigateToSection('properties')}
         />
@@ -91,7 +91,7 @@ function HomeContent() {
           onSelectProperty={(property) => setActivePropertyModal(property)}
         />
 
-        {/* Savings Calculator (Traditional Agent vs RentBridge) */}
+        {/* Savings Calculator (Traditional Agent vs OgaHomes) */}
         <SavingsCalculator
           onExploreProperties={() => handleNavigateToSection('properties')}
         />

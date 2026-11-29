@@ -1,5 +1,5 @@
 /**
- * RentBridge Nigeria - Security & Reliability Input Validation Engine
+ * OgaHomes Nigeria - Security & Reliability Input Validation Engine
  * 
  * Enforces strict client-side validation rules before network dispatch:
  * 1. Nigerian Phone Format (080, 070, 090, 081, 091, 071, +234)

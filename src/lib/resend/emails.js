@@ -13,7 +13,7 @@ export async function sendPropertySubmittedEmail({ listerEmail, listerName, prop
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; color: #151816; background-color: #FBF9F5; border: 1px solid #E8DFC8; border-radius: 16px;">
           <div style="text-align: center; margin-bottom: 24px;">
             <div style="display: inline-block; background-color: #2D5A43; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; font-size: 16px;">
-              RentBridge Nigeria
+              OgaHomes Nigeria
             </div>
             <p style="color: #8F8372; font-size: 12px; margin-top: 4px;">Direct Real Estate • ₦0 Viewing Fees • Zero Street Agents</p>
           </div>
@@ -31,7 +31,7 @@ export async function sendPropertySubmittedEmail({ listerEmail, listerName, prop
             </ul>
           </div>
 
-          <p style="font-size: 12px; color: #8F8372;">RentBridge anti-fraud policy strictly guarantees direct custodian listings only. Your property remains hidden from public searches until verified.</p>
+          <p style="font-size: 12px; color: #8F8372;">OgaHomes anti-fraud policy strictly guarantees direct custodian listings only. Your property remains hidden from public searches until verified.</p>
         </div>
       `,
     });
@@ -55,7 +55,7 @@ export async function sendPropertyApprovedEmail({ listerEmail, listerName, prope
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; color: #151816; background-color: #FBF9F5; border: 1px solid #E8DFC8; border-radius: 16px;">
           <div style="text-align: center; margin-bottom: 24px;">
             <div style="display: inline-block; background-color: #2D5A43; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; font-size: 16px;">
-              RentBridge Nigeria
+              OgaHomes Nigeria
             </div>
           </div>
 
@@ -99,7 +99,7 @@ export async function sendRevisionRequestedEmail({ listerEmail, listerName, prop
             <p style="font-size: 14px; color: #151816; margin: 0;">${feedbackNotes}</p>
           </div>
 
-          <p style="font-size: 13px; color: #4B524D;">Please sign in to your RentBridge Lister Dashboard to edit your listing draft and submit the updated photos or documents.</p>
+          <p style="font-size: 13px; color: #4B524D;">Please sign in to your OgaHomes Lister Dashboard to edit your listing draft and submit the updated photos or documents.</p>
         </div>
       `,
     });
@@ -186,12 +186,12 @@ export async function sendFraudReportAlertEmail({ adminEmail, propertyTitle, lis
   try {
     const data = await resend.emails.send({
       from: EMAIL_SENDER,
-      to: [adminEmail || 'admin@rentbridge.ng'],
+      to: [adminEmail || 'admin@ogahomes.ng'],
       subject: `🚨 URGENT: Fee Extortion Reported on ${propertyTitle}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; color: #151816; background-color: #FEF2F2; border: 1px solid #EF4444; border-radius: 16px;">
           <h2 style="color: #B91C1C;">🚨 Fraud & Fee Extortion Incident Flagged</h2>
-          <p>A prospective tenant reported an inspection fee demand, violating RentBridge zero-agent policy.</p>
+          <p>A prospective tenant reported an inspection fee demand, violating OgaHomes zero-agent policy.</p>
           
           <div style="background-color: white; border: 1px solid #FCA5A5; border-radius: 12px; padding: 16px; margin: 20px 0;">
             <p style="margin: 4px 0;"><strong>Property:</strong> ${propertyTitle}</p>
@@ -234,7 +234,7 @@ export async function sendGatePassConfirmedEmail({
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; color: #151816; background-color: #FBF9F5; border: 1px solid #E8DFC8; border-radius: 16px;">
           <div style="text-align: center; margin-bottom: 24px;">
             <div style="display: inline-block; background-color: #2D5A43; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; font-size: 16px;">
-              RentBridge Nigeria
+              OgaHomes Nigeria
             </div>
           </div>
 
@@ -258,7 +258,7 @@ export async function sendGatePassConfirmedEmail({
           </div>
 
           <div style="background-color: #FEF3C7; border: 1px solid #D97706; border-radius: 8px; padding: 12px; margin: 16px 0; font-size: 12px; color: #92400E;">
-            <strong>⚠️ Zero-Tolerance Extortion Policy:</strong> Physical viewings are 100% free on RentBridge. Never pay money to security guards, caretakers, or agents.
+            <strong>⚠️ Zero-Tolerance Extortion Policy:</strong> Physical viewings are 100% free on OgaHomes. Never pay money to security guards, caretakers, or agents.
           </div>
         </div>
       `,
@@ -299,7 +299,7 @@ export async function sendAlternateTimeProposedEmail({
             <p style="margin: 6px 0;"><strong>Custodian:</strong> ${custodianName}</p>
           </div>
 
-          <p style="font-size: 14px;">Sign in to your RentBridge Tenant Dashboard to accept this new time or select a different viewing slot.</p>
+          <p style="font-size: 14px;">Sign in to your OgaHomes Tenant Dashboard to accept this new time or select a different viewing slot.</p>
         </div>
       `,
     });
@@ -331,7 +331,7 @@ export async function sendDraftExpiringWarningEmail({
           <p>Your listing draft for <strong>${propertyTitle}</strong> has been inactive and will expire in <strong>${daysRemaining} days</strong>.</p>
 
           <div style="background-color: #FEF3C7; border: 1px solid #D97706; border-radius: 12px; padding: 16px; margin: 20px 0; font-size: 13px; color: #92400E;">
-            RentBridge automatically prunes 30-day uncompleted drafts to maintain verified real-time inventory for tenants in Lagos, Abuja, Port Harcourt, and Enugu.
+            OgaHomes automatically prunes 30-day uncompleted drafts to maintain verified real-time inventory for tenants in Lagos, Abuja, Port Harcourt, and Enugu.
           </div>
 
           <p style="font-size: 14px;">Log in to finish uploading your required verification photos and title document to publish your property for free.</p>
@@ -364,7 +364,7 @@ export async function sendPropertyMarkedRentedEmail({
           <p>Hello <strong>${listerName}</strong>,</p>
           <p><strong>${propertyTitle}</strong> has been successfully marked as <strong>Rented</strong> and removed from the active public catalog.</p>
 
-          <p style="font-size: 13px; color: #4B524D;">Thank you for partnering with RentBridge to provide 100% direct, agent-free real estate housing in Nigeria.</p>
+          <p style="font-size: 13px; color: #4B524D;">Thank you for partnering with OgaHomes to provide 100% direct, agent-free real estate housing in Nigeria.</p>
         </div>
       `,
     });
@@ -387,18 +387,18 @@ export async function sendAccountBlacklistedEmail({
     const data = await resend.emails.send({
       from: EMAIL_SENDER,
       to: [userEmail],
-      subject: `🚨 Notice of Account Blacklist: RentBridge Nigeria`,
+      subject: `🚨 Notice of Account Blacklist: OgaHomes Nigeria`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; color: #151816; background-color: #FEF2F2; border: 1px solid #EF4444; border-radius: 16px;">
           <h2 style="color: #B91C1C;">Account Frozen & Blacklisted</h2>
           <p>Hello <strong>${userName}</strong>,</p>
-          <p>Your RentBridge account and associated telephone number have been blacklisted following an anti-fraud investigation.</p>
+          <p>Your OgaHomes account and associated telephone number have been blacklisted following an anti-fraud investigation.</p>
 
           <div style="background-color: white; border: 1px solid #FCA5A5; border-radius: 12px; padding: 16px; margin: 20px 0;">
-            <p style="margin: 0; font-size: 14px; color: #7F1D1D;"><strong>Reason:</strong> ${reason || 'Violation of RentBridge Zero Inspection Fee Guarantee (Inspection fee / registration demand reported)'}</p>
+            <p style="margin: 0; font-size: 14px; color: #7F1D1D;"><strong>Reason:</strong> ${reason || 'Violation of OgaHomes Zero Inspection Fee Guarantee (Inspection fee / registration demand reported)'}</p>
           </div>
 
-          <p style="font-size: 12px; color: #7F1D1D;">If you believe this action was taken in error, contact compliance@rentbridge.ng with your property ownership documentation.</p>
+          <p style="font-size: 12px; color: #7F1D1D;">If you believe this action was taken in error, contact compliance@ogahomes.ng with your property ownership documentation.</p>
         </div>
       `,
     });
@@ -420,12 +420,12 @@ export async function sendWelcomeTenantEmail({
     const data = await resend.emails.send({
       from: EMAIL_SENDER,
       to: [email],
-      subject: `Welcome to RentBridge: Say Goodbye to Street Agents!`,
+      subject: `Welcome to OgaHomes: Say Goodbye to Street Agents!`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; color: #151816; background-color: #FBF9F5; border: 1px solid #E8DFC8; border-radius: 16px;">
           <div style="text-align: center; margin-bottom: 24px;">
             <div style="display: inline-block; background-color: #2D5A43; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; font-size: 16px;">
-              RentBridge Nigeria
+              OgaHomes Nigeria
             </div>
           </div>
 
@@ -463,20 +463,20 @@ export async function sendWelcomeCustodianEmail({
     const data = await resend.emails.send({
       from: EMAIL_SENDER,
       to: [email],
-      subject: `Welcome to RentBridge: List Direct, Zero Middlemen`,
+      subject: `Welcome to OgaHomes: List Direct, Zero Middlemen`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; color: #151816; background-color: #FBF9F5; border: 1px solid #E8DFC8; border-radius: 16px;">
           <div style="text-align: center; margin-bottom: 24px;">
             <div style="display: inline-block; background-color: #2D5A43; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; font-size: 16px;">
-              RentBridge Nigeria
+              OgaHomes Nigeria
             </div>
           </div>
 
           <h2 style="color: #2D5A43;">Welcome, ${name || 'Property Custodian'}!</h2>
-          <p>Your account is registered as a verified <strong>${roleName}</strong> on RentBridge.</p>
+          <p>Your account is registered as a verified <strong>${roleName}</strong> on OgaHomes.</p>
 
           <div style="background-color: white; border: 1px solid #E2D7C8; border-radius: 12px; padding: 16px; margin: 20px 0;">
-            <h4 style="margin-top: 0; color: #151816;">Listing on RentBridge:</h4>
+            <h4 style="margin-top: 0; color: #151816;">Listing on OgaHomes:</h4>
             <ul style="padding-left: 20px; font-size: 13px; color: #4B524D; line-height: 1.8;">
               <li><strong>Direct Matchmaking:</strong> Connect directly with qualified tenants without roadside middleman interference.</li>
               <li><strong>Phase 1 Verification:</strong> Upload 12+ transparency photos (residential) or 17+ (commercial) to earn the Verified Custodian badge.</li>
@@ -516,7 +516,7 @@ export async function sendAppointmentLockedEmail({
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; color: #151816; background-color: #FBF9F5; border: 1px solid #E8DFC8; border-radius: 16px;">
           <div style="text-align: center; margin-bottom: 24px;">
             <div style="display: inline-block; background-color: #2D5A43; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; font-size: 16px;">
-              RentBridge Nigeria
+              OgaHomes Nigeria
             </div>
           </div>
 
@@ -578,7 +578,7 @@ export async function sendMorningInspectionReminderEmail({
 
           ${isTenant ? `
             <div style="background-color: #FEF3C7; border: 1px solid #D97706; border-radius: 8px; padding: 12px; margin: 16px 0; font-size: 12px; color: #92400E;">
-              <strong>⚠️ Zero Fee Guarantee:</strong> Physical viewings are strictly ₦0. If anyone requests gate or registration money, report them from your RentBridge dashboard for an instant listing freeze.
+              <strong>⚠️ Zero Fee Guarantee:</strong> Physical viewings are strictly ₦0. If anyone requests gate or registration money, report them from your OgaHomes dashboard for an instant listing freeze.
             </div>
           ` : `
             <p style="font-size: 13px; color: #4B524D;">Please ensure the property is accessible and compound security has been notified of the visitor.</p>
@@ -619,11 +619,11 @@ export async function sendPostInspectionComplianceCheckEmail({
               Were you asked by anyone to pay ANY inspection, gate, or registration fee?
             </p>
             <div style="display: inline-flex; gap: 12px;">
-              <a href="https://rentbridge.ng/dashboard/inspections?feedback=clean&id=${inspectionId}" 
+              <a href="https://ogahomes.ng/dashboard/inspections?feedback=clean&id=${inspectionId}" 
                  style="background-color: #2D5A43; color: white; padding: 10px 20px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 13px;">
                 ✅ No, 100% Free as Promised
               </a>
-              <a href="https://rentbridge.ng/dashboard/inspections?feedback=extortion&id=${inspectionId}" 
+              <a href="https://ogahomes.ng/dashboard/inspections?feedback=extortion&id=${inspectionId}" 
                  style="background-color: #B91C1C; color: white; padding: 10px 20px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 13px;">
                 🚨 Yes, Money Was Demanded
               </a>
@@ -631,7 +631,7 @@ export async function sendPostInspectionComplianceCheckEmail({
           </div>
 
           <p style="font-size: 12px; color: #8F8372; text-align: center;">
-            RentBridge relies on community verification to eliminate middleman extortion across Lagos, Abuja, Port Harcourt, and Enugu.
+            OgaHomes relies on community verification to eliminate middleman extortion across Lagos, Abuja, Port Harcourt, and Enugu.
           </p>
         </div>
       `,
@@ -669,7 +669,7 @@ export async function sendTenancyAgreementReceiptEmail({
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; color: #151816; background-color: #FBF9F5; border: 1px solid #E8DFC8; border-radius: 16px;">
           <div style="text-align: center; margin-bottom: 24px;">
             <div style="display: inline-block; background-color: #2D5A43; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; font-size: 16px;">
-              RentBridge Nigeria • Official Receipt
+              OgaHomes Nigeria • Official Receipt
             </div>
           </div>
 
@@ -691,7 +691,7 @@ export async function sendTenancyAgreementReceiptEmail({
             <p style="margin: 6px 0; font-size: 12px; color: #4B524D;"><span>Lease Term:</span> <strong>${leaseStartDate || 'Start Date'} to ${leaseEndDate || 'End Date'}</strong></p>
           </div>
 
-          <p style="font-size: 12px; color: #8F8372;">Saved under your RentBridge Legal Vault for immediate verification.</p>
+          <p style="font-size: 12px; color: #8F8372;">Saved under your OgaHomes Legal Vault for immediate verification.</p>
         </div>
       `,
     });
@@ -732,7 +732,7 @@ export async function sendRentRenewalReminderEmail({
           </div>
 
           <p style="font-size: 13px; color: #4B524D;">
-            We advise initiating lease renewal discussions early. As always on RentBridge, renewal agreements carry <strong>0% agent fee and ₦0 agreement extortion</strong>.
+            We advise initiating lease renewal discussions early. As always on OgaHomes, renewal agreements carry <strong>0% agent fee and ₦0 agreement extortion</strong>.
           </p>
         </div>
       `,

@@ -66,7 +66,7 @@ export default function AdminOverviewHub() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-white">
-            RentBridge Platform Compliance & Operations
+            OgaHomes Platform Compliance & Operations
           </h1>
           <p className="text-sm sm:text-base text-[#D4CEC3] leading-relaxed">
             Preserve 100% zero-agent purity across Lagos, Abuja, Port Harcourt, and Enugu. Audit photo quotas, verify legal land titles, monitor accounts in stealth mode, and enforce ₦0 inspection fees.

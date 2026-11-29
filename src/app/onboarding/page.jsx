@@ -83,7 +83,7 @@ function OnboardingContent() {
   // Check persistent storage on mount
   useEffect(() => {
     if (typeof window !== 'undefined') {
-      const stored = localStorage.getItem('rentbridge_form_submitted');
+      const stored = localStorage.getItem('ogahomes_form_submitted');
       if (stored === 'true') {
         setIsSubmitted(true);
       }
@@ -154,10 +154,10 @@ function OnboardingContent() {
       setIsSubmitted(true);
       setSubmittedRole(data.role || queryRole || formData.category.toLowerCase());
       if (typeof window !== 'undefined') {
-        localStorage.setItem('rentbridge_form_submitted', 'true');
+        localStorage.setItem('ogahomes_form_submitted', 'true');
       }
     } catch (err) {
-      console.error('[RentBridge Onboarding Submit Error]:', err);
+      console.error('[OgaHomes Onboarding Submit Error]:', err);
       setErrorMessage(
         err.message || 'A network error occurred while saving your onboarding details. Please try again.'
       );
@@ -190,7 +190,7 @@ function OnboardingContent() {
             </div>
             <div>
               <span className="text-lg sm:text-xl font-black tracking-tight text-[#151816]">
-                Rent<span className="text-[#2D5A43]">Bridge</span>
+                Oga<span className="text-[#2D5A43]">Homes</span>
               </span>
               <span className="text-[9px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-[#EBF2ED] text-[#2D5A43] border border-[#2D5A43]/20 ml-1.5">
                 Onboarding
@@ -259,7 +259,7 @@ function OnboardingContent() {
           <div className="px-6 py-4 bg-[#F5EFEB] border-b border-[#E8DFC8] flex items-center justify-between text-xs text-[#4B524D]">
             <div className="flex items-center gap-2">
               <Building2 className="w-4 h-4 text-[#2D5A43]" />
-              <span className="font-bold text-[#1E3F2F] tracking-tight text-sm">RentBridge Onboarding Registration</span>
+              <span className="font-bold text-[#1E3F2F] tracking-tight text-sm">OgaHomes Onboarding Registration</span>
             </div>
             <div className="flex items-center gap-1.5 text-[11px] font-semibold text-[#2D5A43]">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
@@ -451,7 +451,7 @@ function OnboardingContent() {
 
       {/* Footer */}
       <footer className="py-4 border-t border-[#E8DFC8] text-center text-xs text-[#8F8372]">
-        <p>© {new Date().getFullYear()} RentBridge Nigeria Ltd. ₦0 Viewing Fees • Verified Custodians Only.</p>
+        <p>© {new Date().getFullYear()} OgaHomes Nigeria Ltd. ₦0 Viewing Fees • Verified Custodians Only.</p>
       </footer>
     </div>
   );

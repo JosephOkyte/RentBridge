@@ -23,7 +23,7 @@ export default function SavingsCalculator({ onExploreProperties }) {
             How Much Do You Save Bypassing Street Agents?
           </h2>
           <p className="text-base text-[#4B524D]">
-            Nigerian agents inflate your move-in cost by 20% to 30% with non-negotiable "agency fees", "legal fees", and endless inspection charges. See how RentBridge puts that money back in your pocket.
+            Nigerian agents inflate your move-in cost by 20% to 30% with non-negotiable "agency fees", "legal fees", and endless inspection charges. See how OgaHomes puts that money back in your pocket.
           </p>
         </div>
 
@@ -100,7 +100,7 @@ export default function SavingsCalculator({ onExploreProperties }) {
               </div>
             </div>
 
-            {/* The RentBridge Direct Way */}
+            {/* The OgaHomes Direct Way */}
             <div className="p-6 rounded-2xl bg-[#F0F7F3] border border-[#8AE0B3]/60 space-y-5 relative overflow-hidden">
               <div className="absolute top-0 right-0 bg-[#2D5A43] text-white text-[10px] uppercase font-extrabold px-3 py-1 rounded-bl-xl">
                 Direct Deal
@@ -108,7 +108,7 @@ export default function SavingsCalculator({ onExploreProperties }) {
 
               <div className="flex items-center justify-between">
                 <span className="text-xs font-bold uppercase tracking-wider text-[#1E3F2F] flex items-center gap-1.5">
-                  <CheckCircle className="w-4 h-4 text-[#2D5A43]" /> The RentBridge Direct Way
+                  <CheckCircle className="w-4 h-4 text-[#2D5A43]" /> The OgaHomes Direct Way
                 </span>
               </div>
 

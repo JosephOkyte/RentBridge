@@ -21,18 +21,18 @@ export function calculateTraditionalCosts(annualRent) {
   const inspectionFees = 20000;         // ~₦5,000 x 4 trips wasted with street agents
   const totalWastedFees = agencyFee + legalFee + inspectionFees;
   
-  // RentBridge direct costs
-  const rentBridgePlatformFee = Math.min(25000, annualRent * 0.015); // flat modest convenience fee or 1.5% max
-  const rentBridgeInspectionFee = 0; // Always 100% free
+  // OgaHomes direct costs
+  const ogaHomesPlatformFee = Math.min(25000, annualRent * 0.015); // flat modest convenience fee or 1.5% max
+  const ogaHomesInspectionFee = 0; // Always 100% free
 
-  const totalSaved = totalWastedFees - rentBridgePlatformFee;
+  const totalSaved = totalWastedFees - ogaHomesPlatformFee;
 
   return {
     traditionalAgencyFee: agencyFee,
     traditionalLegalFee: legalFee,
     traditionalInspectionFees: inspectionFees,
     traditionalTotalOverhead: totalWastedFees,
-    rentBridgeFee: rentBridgePlatformFee,
+    ogaHomesFee: ogaHomesPlatformFee,
     totalSaved: Math.max(0, totalSaved)
   };
 }

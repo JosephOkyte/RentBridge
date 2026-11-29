@@ -110,7 +110,7 @@ export async function GET() {
           listerRole: p.lister_role || 'landlord',
           listerName: p.lister_name || 'Property Custodian',
           listerPhone: p.lister_phone || '+234 800 000 0000',
-          listerEmail: p.lister_email || 'custodian@rentbridge.ng',
+          listerEmail: p.lister_email || 'custodian@ogahomes.ng',
           submittedAt: p.created_at,
           idDocumentType: p.id_document_type || 'Proof of Custody',
           idNumber: p.id_number || 'N/A',
@@ -463,7 +463,7 @@ export async function POST(request) {
     if (action === 'blacklist') {
       const blacklistedEmail = body.userEmail || listerEmail;
       const blacklistedName = body.userName || listerName || 'Account Holder';
-      const blacklistReason = reason || 'Violation of RentBridge Zero Inspection Fee Guarantee (Inspection fee / registration demand reported)';
+      const blacklistReason = reason || 'Violation of OgaHomes Zero Inspection Fee Guarantee (Inspection fee / registration demand reported)';
 
       if (blacklistedEmail) {
         await notifyAccountBlacklisted({
@@ -476,7 +476,7 @@ export async function POST(request) {
 
       return NextResponse.json({
         success: true,
-        message: `Listing frozen and telephone number added to RentBridge national anti-agent blacklist. Formal notice dispatched.`,
+        message: `Listing frozen and telephone number added to OgaHomes national anti-agent blacklist. Formal notice dispatched.`,
       });
     }
 

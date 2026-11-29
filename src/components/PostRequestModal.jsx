@@ -191,14 +191,14 @@ export default function PostRequestModal({ isOpen, onClose, onSuccess }) {
 
       const data = await res.json();
       if (!res.ok) {
-        throw new Error(data.error || 'Failed to submit housing request to RentBridge database.');
+        throw new Error(data.error || 'Failed to submit housing request to OgaHomes database.');
       }
 
       // 5. Success Confirmation Flow
       setSubmittedTicket(data.request);
       if (onSuccess) onSuccess(data.request);
     } catch (err) {
-      console.error('[RentBridge Housing Request Error]:', err);
+      console.error('[OgaHomes Housing Request Error]:', err);
       setErrorMessage(err.message || 'Something went wrong submitting your request. Please try again.');
     } finally {
       setLoading(false);
@@ -316,7 +316,7 @@ export default function PostRequestModal({ isOpen, onClose, onSuccess }) {
                 </button>
 
                 <a
-                  href={`https://wa.me/?text=${encodeURIComponent(`Hello! I just published a verified housing request on RentBridge [${submittedTicket.ticketId}] for ${submittedTicket.propertyTypeLabel} in ${submittedTicket.cityName} (Budget: ${formatNaira(submittedTicket.minBudget)} - ${formatNaira(submittedTicket.maxBudget)}/yr). Verified owners can propose with ₦0 agent fees: ${window.location.origin}/requests`)}`}
+                  href={`https://wa.me/?text=${encodeURIComponent(`Hello! I just published a verified housing request on OgaHomes [${submittedTicket.ticketId}] for ${submittedTicket.propertyTypeLabel} in ${submittedTicket.cityName} (Budget: ${formatNaira(submittedTicket.minBudget)} - ${formatNaira(submittedTicket.maxBudget)}/yr). Verified owners can propose with ₦0 agent fees: ${window.location.origin}/requests`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold bg-[#25D366] hover:bg-[#20ba59] text-white shadow-md shadow-[#25D366]/20 transition-all cursor-pointer">
@@ -628,7 +628,7 @@ export default function PostRequestModal({ isOpen, onClose, onSuccess }) {
                     className="mt-0.5 rounded border-[#D7CBBB] text-[#2D5A43] focus:ring-[#2D5A43]"
                   />
                   <span className="text-xs text-[#4B524D] leading-tight">
-                    I agree to deal direct with verified property owners or authorized legal custodians only. I understand that RentBridge charges <strong>₦0 agent fee</strong> and guarantees free inspections.
+                    I agree to deal direct with verified property owners or authorized legal custodians only. I understand that OgaHomes charges <strong>₦0 agent fee</strong> and guarantees free inspections.
                   </span>
                 </label>
               </div>

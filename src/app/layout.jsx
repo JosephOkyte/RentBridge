@@ -4,7 +4,7 @@ import AdaChatWidget from '../components/AdaChatWidget';
 import './globals.css';
 
 export const metadata = {
-  title: 'RentBridge | Bridging the Gap Between Landlords and Tenants in Nigeria',
+  title: 'OgaHomes | Bridging the Gap Between Landlords and Tenants in Nigeria',
   description: 'Nigeria\'s verified direct rental marketplace connecting tenants directly with landlords, caretakers, and legal custodians. ₦0 viewing fees and 0% agency cuts across Lagos, Abuja, Port Harcourt, and Enugu.',
   icons: {
     icon: [

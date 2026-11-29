@@ -112,7 +112,7 @@ export default function InspectionsPage() {
       setActionSuccessMsg(data.message || 'Viewing slot confirmed successfully!');
       loadData();
     } catch (err) {
-      console.error('[RentBridge Confirm Slot Error]:', err);
+      console.error('[OgaHomes Confirm Slot Error]:', err);
       setActionErrorMsg(err.message || 'Network error occurred while confirming slot. Please retry.');
     } finally {
       setProcessingAction(false);
@@ -176,7 +176,7 @@ export default function InspectionsPage() {
       setAlternateModalOpen(false);
       loadData();
     } catch (err) {
-      console.error('[RentBridge Alternate Submit Error]:', err);
+      console.error('[OgaHomes Alternate Submit Error]:', err);
       setActionErrorMsg(err.message || 'Network error transmitting proposal. Please retry.');
     } finally {
       setProcessingAction(false);
@@ -210,7 +210,7 @@ export default function InspectionsPage() {
       setActionSuccessMsg(data.message || 'Alternate viewing time confirmed!');
       loadData();
     } catch (err) {
-      console.error('[RentBridge Accept Alternate Error]:', err);
+      console.error('[OgaHomes Accept Alternate Error]:', err);
       setActionErrorMsg(err.message || 'Network error accepting slot. Please retry.');
     } finally {
       setProcessingAction(false);
@@ -259,7 +259,7 @@ export default function InspectionsPage() {
       }
       setReportSent(true);
     } catch (err) {
-      console.error('[RentBridge Extortion Report Error]:', err);
+      console.error('[OgaHomes Extortion Report Error]:', err);
       setReportError(err.message || 'A network error occurred while submitting your report. Please try again.');
     } finally {
       setProcessingReport(false);
@@ -315,8 +315,8 @@ export default function InspectionsPage() {
             <h4 className="text-xs sm:text-sm font-bold text-[#1E3F2F]">100% Free Inspection Guarantee</h4>
             <p className="text-[11px] text-[#2D5A43]">
               {isLister 
-                ? 'As a verified RentBridge custodian, you agree never to charge or solicit inspection or registration fees.'
-                : 'Never give transport money or viewing fees to anyone. All inspections on RentBridge are strictly ₦0.'}
+                ? 'As a verified OgaHomes custodian, you agree never to charge or solicit inspection or registration fees.'
+                : 'Never give transport money or viewing fees to anyone. All inspections on OgaHomes are strictly ₦0.'}
             </p>
           </div>
         </div>
@@ -490,7 +490,7 @@ export default function InspectionsPage() {
                           ✓ Slot Confirmed
                         </div>
                         <a
-                          href={`https://wa.me/${getCleanPhone(item.tenantPhone || item.tenant_phone)}?text=Hello%20${encodeURIComponent(item.tenantName || item.tenant_name || 'Tenant')},%20this%20is%20${encodeURIComponent(item.listerName || item.lister_name || 'Custodian')}%20from%20RentBridge.%20I%20have%20confirmed%20your%20viewing%20for%20${encodeURIComponent(item.propertyTitle || item.property_title)}%20on%20${encodeURIComponent(item.scheduledDate || item.scheduled_at)}.`}
+                          href={`https://wa.me/${getCleanPhone(item.tenantPhone || item.tenant_phone)}?text=Hello%20${encodeURIComponent(item.tenantName || item.tenant_name || 'Tenant')},%20this%20is%20${encodeURIComponent(item.listerName || item.lister_name || 'Custodian')}%20from%20OgaHomes.%20I%20have%20confirmed%20your%20viewing%20for%20${encodeURIComponent(item.propertyTitle || item.property_title)}%20on%20${encodeURIComponent(item.scheduledDate || item.scheduled_at)}.`}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="w-full py-2 rounded-xl bg-[#2D5A43] hover:bg-[#1E3F2F] text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 shadow-xs transition-all">
@@ -522,7 +522,7 @@ export default function InspectionsPage() {
 
                     <div className="flex items-center gap-2">
                       <a
-                        href={`https://wa.me/${getCleanPhone(item.listerWhatsapp || item.listerPhone || item.lister_phone)}?text=Hello%20${encodeURIComponent(item.listerName || item.lister_name || 'Custodian')},%20I%20am%20calling%20regarding%20my%20confirmed%20free%20inspection%20for%20${encodeURIComponent(item.propertyTitle || item.property_title)}%20via%20RentBridge.`}
+                        href={`https://wa.me/${getCleanPhone(item.listerWhatsapp || item.listerPhone || item.lister_phone)}?text=Hello%20${encodeURIComponent(item.listerName || item.lister_name || 'Custodian')},%20I%20am%20calling%20regarding%20my%20confirmed%20free%20inspection%20for%20${encodeURIComponent(item.propertyTitle || item.property_title)}%20via%20OgaHomes.`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex-1 py-2 rounded-xl bg-[#2D5A43] hover:bg-[#1E3F2F] text-white text-xs font-bold text-center flex items-center justify-center gap-1 shadow-xs">

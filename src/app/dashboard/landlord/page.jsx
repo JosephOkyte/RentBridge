@@ -253,7 +253,7 @@ export default function LandlordDashboardPage() {
               icon={Calendar}
               badge="Custodian Dispatch Ready"
               title="No inspection appointments booked yet today"
-              description="Your verified listings are live across the RentBridge network. When prospective tenants schedule physical viewing slots, their requests and contact logs will appear here for confirmation."
+              description="Your verified listings are live across the OgaHomes network. When prospective tenants schedule physical viewing slots, their requests and contact logs will appear here for confirmation."
               primaryAction={{
                 label: "Share Your Public Listing Link →",
                 href: "/#properties",
