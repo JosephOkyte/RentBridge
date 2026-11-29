@@ -1,4 +1,4 @@
-# RentBridge
+# OgaHomes
 
 > *"Bridging the gap between landlords and tenants"*
 
