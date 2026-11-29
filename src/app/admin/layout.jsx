@@ -34,7 +34,7 @@ export default function AdminLayout({ children }) {
           <div className="flex items-center gap-3">
             <Link href="/" className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-lg bg-[#2D5A43] text-white flex items-center justify-center font-bold text-sm">
-                RB
+                OH
               </div>
               <span className="font-extrabold text-base tracking-tight text-white">
                 OgaHomes <span className="text-[#8AE0B3]">Compliance Operations</span>

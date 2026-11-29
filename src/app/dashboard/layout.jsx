@@ -88,7 +88,7 @@ export default function DashboardLayout({ children }) {
           <div className="p-6 border-b border-[#E8DFC8] flex items-center justify-between">
             <Link href="/" className="flex items-center gap-2.5">
               <div className="w-10 h-10 rounded-xl bg-[#2D5A43] flex items-center justify-center text-white font-black text-lg shadow-sm">
-                RB
+                OH
               </div>
               <div>
                 <span className="text-xl font-black text-[#151816] tracking-tight">

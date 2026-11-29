@@ -168,7 +168,7 @@ function GetStartedContent() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2.5">
             <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#2D5A43] flex items-center justify-center text-white font-black text-lg shadow-sm">
-              RB
+              OH
             </div>
             <div>
               <span className="text-xl sm:text-2xl font-black text-[#151816] tracking-tight">
