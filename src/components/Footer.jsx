@@ -27,8 +27,8 @@ export default function Footer({ onNavigateToSection, onOpenListModal, onSelectC
             </div>
 
             <p className="text-xs text-[#E2D7C8] leading-relaxed max-w-sm">
-              "Bridging the gap between landlords and tenants."
-              Nigeria's direct real estate platform eliminating street agents, 10% agency cuts, and fake inspection fees.
+              &ldquo;Direct landlords. Zero agents. Verified homes.&rdquo;
+              Nigeria&apos;s direct real estate platform eliminating street agents, 10% agency cuts, and fake inspection fees.
             </p>
 
             <div className="p-3.5 rounded-xl bg-[#1E3F2F]/60 border border-[#2D5A43] text-xs text-[#8AE0B3] space-y-1">

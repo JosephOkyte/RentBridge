@@ -218,7 +218,7 @@ export default function Hero({
         {/* Main Headline (Underline removed from landlords) */}
         <div className="space-y-3 sm:space-y-4 max-w-4xl mx-auto">
           <h1 className="text-3xl xs:text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.14] drop-shadow-md">
-            Bridging the gap between <br className="hidden sm:inline" />
+            Direct access between <br className="hidden sm:inline" />
             <span className="text-[#8AE0B3]">
               landlords
             </span> and tenants.

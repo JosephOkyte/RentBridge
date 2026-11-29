@@ -2,7 +2,7 @@
   "name": "ogahomes",
   "private": true,
   "version": "0.1.0",
-  "description": "Bridging the gap between landlords and tenants in Nigeria",
+  "description": "OgaHomes — Direct landlords and verified homes in Nigeria with ₦0 agent fees",
   "type": "module",
   "scripts": {
     "dev": "next dev --webpack",

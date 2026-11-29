@@ -65,7 +65,7 @@ export default function Navbar({ onOpenListModal, onNavigateToSection }) {
                 </span>
               </div>
               <p className="text-[10px] sm:text-[11px] text-[#4B524D] font-medium leading-none mt-0.5 hidden xs:block">
-                Bridging landlords & tenants
+                Direct landlords. Zero agents.
               </p>
             </div>
           </Link>

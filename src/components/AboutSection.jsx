@@ -72,7 +72,7 @@ export default function AboutSection({ onExploreVacancies }) {
             Eradicating the "Agent Pandemic" in Nigerian Real Estate
           </h2>
           <p className="text-base sm:text-lg text-[#4B524D] leading-relaxed">
-            Bridging the gap between property owners and tenants with total transparency, zero middleman extortion, and authenticated peace of mind.
+            Connecting property owners and tenants directly with total transparency, zero middleman extortion, and authenticated peace of mind.
           </p>
         </div>
 
@@ -126,7 +126,7 @@ export default function AboutSection({ onExploreVacancies }) {
                   OgaHomes Nigeria Ltd.
                 </h3>
                 <p className="text-xs text-[#E2D7C8] mt-1 font-medium italic">
-                  "Bridging the gap between landlords and tenants"
+                  &ldquo;Direct landlords. Zero agents. Verified homes.&rdquo;
                 </p>
               </div>
 
