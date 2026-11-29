@@ -23,6 +23,16 @@ export default function RootLayout({ children }) {
     <ClerkProvider>
       <html lang="en" suppressHydrationWarning>
         <head>
+          <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5MHF63G2"></script>
+          <script
+            dangerouslySetInnerHTML={{
+              __html: `
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+              `,
+            }}
+          />
           <script
             dangerouslySetInnerHTML={{
               __html: `
