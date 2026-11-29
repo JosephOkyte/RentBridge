@@ -2,7 +2,7 @@
 
 > *"Bridging the gap between landlords and tenants"*
 
-**RentBridge** is a direct real estate marketplace engineered for the Nigerian rental market. Designed to eradicate the "Agent Pandemic", RentBridge directly connects vetted prospective tenants with verified property custodians—**Landlords**, resident **Caretakers**, and retained **Legal Custodians (Lawyers)**—completely eliminating street agents, illegal inspection fees, and arbitrary 10% agency markups.
+**OgaHomes** is a direct real estate marketplace engineered for the Nigerian rental market. Designed to eradicate the "Agent Pandemic", RentBridge directly connects vetted prospective tenants with verified property custodians—**Landlords**, resident **Caretakers**, and retained **Legal Custodians (Lawyers)**—completely eliminating street agents, illegal inspection fees, and arbitrary 10% agency markups.
 
 ---
 
