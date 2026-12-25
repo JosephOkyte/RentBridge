@@ -140,9 +140,9 @@ function GetStartedContent() {
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ role: roleId }),
         });
-        const data = await res.json();
+        const data = await res.json().catch(() => ({}));
         if (!res.ok) {
-          throw new Error(data.error || 'Failed to assign role.');
+          throw new Error(data.error || 'Failed to assign role. Please try again.');
         }
 
         // 4. Success Confirmation Flow -> Route to n8n intake onboarding form before dashboard

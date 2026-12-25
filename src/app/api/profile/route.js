@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { currentUser } from '@clerk/nextjs/server';
+import { currentUser, clerkClient } from '@clerk/nextjs/server';
 import { createAdminClient } from '../../../lib/supabase/admin';
 import { notifyWelcome } from '../../../lib/notifications';
 
@@ -26,26 +26,43 @@ export async function GET() {
     }
 
     const email = user.primaryEmailAddress?.emailAddress || '';
+    const fullName = user.fullName || `${user.firstName || ''} ${user.lastName || ''}`.trim() || 'Verified User';
     const isClerkAdmin = user.publicMetadata?.role === 'admin';
     const isAdminEmail = email.endsWith('@ogahomes.ng') || email === 'admin@ogahomes.ng' || email === 'josephokyte@gmail.com';
     const isSuperAdmin = isClerkAdmin || isAdminEmail || profile?.role === 'admin';
 
     let finalProfile = profile;
+    if (!finalProfile && user.publicMetadata?.role && !isSuperAdmin) {
+      finalProfile = {
+        clerk_id: user.id,
+        email,
+        full_name: fullName,
+        phone: user.primaryPhoneNumber?.phoneNumber || '',
+        role: user.publicMetadata.role,
+        is_verified: user.publicMetadata.role === 'tenant',
+        city_hub: 'lagos',
+      };
+    }
+
     if (isSuperAdmin) {
       if (!profile) {
-        const { data: createdAdmin } = await adminClient
-          .from('profiles')
-          .upsert({
-            clerk_id: user.id,
-            email,
-            full_name: user.fullName || 'Super Admin',
-            role: 'admin',
-            is_verified: true,
-            city_hub: 'lagos',
-          })
-          .select()
-          .maybeSingle();
-        finalProfile = createdAdmin || { role: 'admin', is_verified: true, email, full_name: user.fullName || 'Admin' };
+        try {
+          const { data: createdAdmin } = await adminClient
+            .from('profiles')
+            .upsert({
+              clerk_id: user.id,
+              email,
+              full_name: user.fullName || 'Super Admin',
+              role: 'admin',
+              is_verified: true,
+              city_hub: 'lagos',
+            })
+            .select()
+            .maybeSingle();
+          finalProfile = createdAdmin || { role: 'admin', is_verified: true, email, full_name: user.fullName || 'Admin' };
+        } catch {
+          finalProfile = { role: 'admin', is_verified: true, email, full_name: user.fullName || 'Admin' };
+        }
       } else {
         finalProfile = { ...profile, role: 'admin' };
       }
@@ -147,24 +164,6 @@ export async function POST(request) {
     const email = user.primaryEmailAddress?.emailAddress || '';
     const fullName = user.fullName || `${user.firstName || ''} ${user.lastName || ''}`.trim() || 'Verified User';
 
-    const adminClient = createAdminClient();
-
-    // Check if profile already exists (strict rule: no role switching once set)
-    const { data: existing } = await adminClient
-      .from('profiles')
-      .select('*')
-      .eq('clerk_id', user.id)
-      .maybeSingle();
-
-    if (existing) {
-      return NextResponse.json(
-        {
-          error: `Your account is already registered as a ${existing.role.toUpperCase()}. To maintain 100% data integrity and zero-agent purity, role switching is disabled. If you wish to use another role, please sign in with your separate ${role} account.`,
-        },
-        { status: 400 }
-      );
-    }
-
     const newProfile = {
       clerk_id: user.id,
       email,
@@ -178,25 +177,88 @@ export async function POST(request) {
       updated_at: new Date().toISOString(),
     };
 
-    const { data: inserted, error: insertError } = await adminClient
-      .from('profiles')
-      .insert([newProfile])
-      .select()
-      .single();
+    let inserted = null;
+    let dbFallback = false;
 
-    if (insertError) {
-      return NextResponse.json({ error: insertError.message }, { status: 500 });
+    try {
+      const adminClient = createAdminClient();
+
+      // Check if profile already exists (strict rule: no role switching once set)
+      const { data: existing, error: existingErr } = await adminClient
+        .from('profiles')
+        .select('*')
+        .eq('clerk_id', user.id)
+        .maybeSingle();
+
+      if (existingErr) {
+        throw new Error(existingErr.message);
+      }
+
+      if (existing) {
+        if (existing.role === role) {
+          return NextResponse.json({ success: true, profile: existing });
+        }
+        return NextResponse.json(
+          {
+            error: `Your account is already registered as a ${existing.role.toUpperCase()}. To maintain 100% data integrity and zero-agent purity, role switching is disabled. If you wish to use another role, please sign in with your separate ${role} account.`,
+          },
+          { status: 400 }
+        );
+      }
+
+      const { data: dbInserted, error: insertError } = await adminClient
+        .from('profiles')
+        .insert([newProfile])
+        .select()
+        .single();
+
+      if (insertError) {
+        throw new Error(insertError.message);
+      }
+      inserted = dbInserted;
+    } catch (dbErr) {
+      console.warn('[Profile POST Supabase fallback]:', dbErr.message);
+      dbFallback = true;
+
+      // Enforce role lock from Clerk publicMetadata if Supabase is unreachable
+      const clerkRole = user.publicMetadata?.role;
+      if (clerkRole && clerkRole !== 'admin' && clerkRole !== role) {
+        return NextResponse.json(
+          {
+            error: `Your account is already registered as a ${clerkRole.toUpperCase()}. To maintain 100% data integrity and zero-agent purity, role switching is disabled. If you wish to use another role, please sign in with your separate ${role} account.`,
+          },
+          { status: 400 }
+        );
+      }
+      inserted = newProfile;
     }
 
-    // Trigger Welcome Pack via Email + WhatsApp
-    await notifyWelcome({
-      email,
-      phone: newProfile.phone || newProfile.whatsapp,
-      name: fullName,
-      role,
-    });
+    // Persist role to Clerk publicMetadata as durable identity backup
+    try {
+      const client = await clerkClient();
+      await client.users.updateUserMetadata(user.id, {
+        publicMetadata: {
+          ...user.publicMetadata,
+          role: user.publicMetadata?.role === 'admin' ? 'admin' : role,
+        },
+      });
+    } catch (clerkErr) {
+      console.warn('[Profile POST Clerk metadata warning]:', clerkErr.message);
+    }
 
-    return NextResponse.json({ success: true, profile: inserted });
+    // Trigger Welcome Pack via Email + WhatsApp (non-blocking)
+    try {
+      await notifyWelcome({
+        email,
+        phone: newProfile.phone || newProfile.whatsapp,
+        name: fullName,
+        role,
+      });
+    } catch (notifyErr) {
+      console.warn('[Profile POST Welcome Notification warning]:', notifyErr.message);
+    }
+
+    return NextResponse.json({ success: true, profile: inserted, fallback: dbFallback });
   } catch (err) {
     return NextResponse.json({ error: err.message }, { status: 500 });
   }
